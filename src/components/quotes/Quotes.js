@@ -9,7 +9,7 @@ const Quotes = ({ filteredQuotes, categories, category, handleCategoryChange, ad
       <div className='quotes wrapper'>
         <div className= 'category-header'>
           <h2 className= 'category-header'>Pick your favorite quotes below</h2>
-          <p>Browse through your collection of quotes</p> 
+          <p> You have {filteredQuotes.length} {category !== "All" && category} {filteredQuotes === 1 ? "quote" : "quotes!"}</p> 
           <CategoryForm categories={categories} category={category} handleCategoryChange={handleCategoryChange} />
         </div>
         {filteredQuotes.map((quote) => (
